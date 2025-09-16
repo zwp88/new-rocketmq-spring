@@ -38,7 +38,7 @@
         <project.rootdir>${project.basedir}/..</project.rootdir>
 
         <spring.boot.version>3.5.3</spring.boot.version>
-        <spring.version>6.2.8</spring.version>
+        <spring.version>6.2.11</spring.version>
 
         <rocketmq.spring.boot.version>2.3.5-SNAPSHOT</rocketmq.spring.boot.version>
 
